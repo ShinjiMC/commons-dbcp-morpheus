@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/commons-dbcp-morpheus/static/css/main.29797df8.chunk.css",
+    "main.js": "/commons-dbcp-morpheus/static/js/main.d8a9004c.chunk.js",
+    "main.js.map": "/commons-dbcp-morpheus/static/js/main.d8a9004c.chunk.js.map",
+    "runtime-main.js": "/commons-dbcp-morpheus/static/js/runtime-main.33506973.js",
+    "runtime-main.js.map": "/commons-dbcp-morpheus/static/js/runtime-main.33506973.js.map",
+    "static/css/2.a7cecf69.chunk.css": "/commons-dbcp-morpheus/static/css/2.a7cecf69.chunk.css",
+    "static/js/2.a54ad623.chunk.js": "/commons-dbcp-morpheus/static/js/2.a54ad623.chunk.js",
+    "static/js/2.a54ad623.chunk.js.map": "/commons-dbcp-morpheus/static/js/2.a54ad623.chunk.js.map",
+    "index.html": "/commons-dbcp-morpheus/index.html",
+    "precache-manifest.711cdc47cf0c6b1b4f00cedff59f4e47.js": "/commons-dbcp-morpheus/precache-manifest.711cdc47cf0c6b1b4f00cedff59f4e47.js",
+    "service-worker.js": "/commons-dbcp-morpheus/service-worker.js",
+    "static/css/2.a7cecf69.chunk.css.map": "/commons-dbcp-morpheus/static/css/2.a7cecf69.chunk.css.map",
+    "static/css/main.29797df8.chunk.css.map": "/commons-dbcp-morpheus/static/css/main.29797df8.chunk.css.map",
+    "static/js/2.a54ad623.chunk.js.LICENSE.txt": "/commons-dbcp-morpheus/static/js/2.a54ad623.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.33506973.js",
+    "static/css/2.a7cecf69.chunk.css",
+    "static/js/2.a54ad623.chunk.js",
+    "static/css/main.29797df8.chunk.css",
+    "static/js/main.d8a9004c.chunk.js"
+  ]
+}
